@@ -1,0 +1,137 @@
+{
+  "common": {
+    "appName": "Volunteer Connect",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "logout": "Log Out",
+    "editProfile": "Edit Profile"
+  },
+  "auth": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "forgotPassword": "Forgot Password?",
+    "sendResetLink": "Send Reset Link",
+    "checkInbox": "Check your inbox",
+    "noAccount": "Don't have an account? Sign Up",
+    "haveAccount": "Already have an account? Log In",
+    "invalidEmail": "Looks like that email isn't valid",
+    "passwordRequired": "Password is required",
+    "loginError": "Invalid email or password"
+  },
+  "roleSelection": {
+    "heading": "What brings you here?",
+    "volunteer": "Volunteer",
+    "volunteerDesc": "I want to give my time and skills",
+    "orphanageAdmin": "Orphanage Admin",
+    "orphanageAdminDesc": "I manage an orphanage"
+  },
+  "volunteerDashboard": {
+    "greeting": "Good morning, {{name}}",
+    "nearbyRequests": "Showing requests near you",
+    "noMatches": "No matches yet. Update your profile to see more opportunities.",
+    "updateProfile": "Update Profile",
+    "apply": "Apply",
+    "applied": "Applied"
+  },
+  "adminDashboard": {
+    "active": "Active",
+    "pending": "Pending",
+    "upcoming": "Upcoming",
+    "viewApplicants": "View Applicants",
+    "postRequest": "Post a Request",
+    "noRequests": "No requests yet. Post your first request!"
+  },
+  "requests": {
+    "title": "Title",
+    "description": "Description",
+    "requiredSkills": "Required Skills",
+    "dateTime": "Date & Time",
+    "maxVolunteers": "Max Volunteers",
+    "expiryDate": "Expiry Date",
+    "postRequest": "Post Request",
+    "postSuccess": "Request posted successfully!"
+  },
+  "applications": {
+    "myApplications": "My Applications",
+    "noApplications": "You haven't applied to anything yet. Browse opportunities on Home.",
+    "markCompleted": "Mark as Completed",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "expired": "Expired",
+      "closed": "Closed"
+    }
+  },
+  "donations": {
+    "foodType": "Food Type",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "preferredDate": "Preferred Date",
+    "deliveryMethod": "Delivery Method",
+    "iWillDeliver": "I'll Deliver",
+    "pleasePickUp": "Please Pick Up",
+    "selectOrphanage": "Select Orphanage",
+    "submitDonation": "Submit Donation",
+    "myDonations": "My Donations",
+    "noDonations": "No donations yet."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all as read",
+    "empty": "You're all caught up 🎉"
+  },
+  "profile": {
+    "skills": "Skills",
+    "availability": "Availability",
+    "rating": "Rating",
+    "orphanageName": "Orphanage Name",
+    "address": "Address",
+    "contact": "Contact"
+  },
+  "skills": {
+    "Teaching": "Teaching",
+    "Cooking": "Cooking",
+    "Medical": "Medical",
+    "Sports": "Sports",
+    "Music": "Music",
+    "Art": "Art",
+    "Counseling": "Counseling",
+    "IT": "IT",
+    "Driving": "Driving",
+    "Other": "Other"
+  },
+  "days": {
+    "Mon": "Mon",
+    "Tue": "Tue",
+    "Wed": "Wed",
+    "Thu": "Thu",
+    "Fri": "Fri",
+    "Sat": "Sat",
+    "Sun": "Sun"
+  },
+  "timeSlots": {
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening"
+  },
+  "nav": {
+    "home": "Home",
+    "applications": "Apps",
+    "donations": "Food",
+    "profile": "Profile",
+    "post": "Post",
+    "notifications": "Notifications"
+  }
+}
